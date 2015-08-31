@@ -1,0 +1,1 @@
+SmartBot Wiki by @RedPhantom. [VISIT THE SITE](http://redphantom.github.io/SmartBot) | **FORK US ON GITHUB**
