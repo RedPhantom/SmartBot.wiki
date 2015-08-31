@@ -9,4 +9,4 @@ They are build like so:
 * ANV (send Analog Value) = A number from 0 to 5 = Yes. A 10-bit Integer (0 to 1024).
 * LMS (Left Motor Speed) = A number from -255 to 255. _-255 to 0 is reverse mode on the motor and 0 to 255 is forward mode. 0 is a complete stop._
 * RMS (Right Motor Speed) = Completely the same as LMS.
-* GDM (Get Distance Measurement) = _Used for an _HC-SR04_ ulstrasonic distance sensor_. Returns the distance in Centigrade (centimetres, CM)
+* GDM (Get Distance Measurement) = _Used for an _HC-SR04_ ulstrasonic distance sensor_. Returns the distance in centimetres, CM
