@@ -7,7 +7,7 @@ Then I will start the script like this: `sudo python SBcontrolPi.py ttyACM0`. Le
 * sudo - Give the script root permissions to talk through Tcp.
 * python - The name of the interpreter of the code.
 * SBcontrolPi.py - The name of the script we run.
-* ACM0 - The argument of the Serial port. Change it to the name of the port on your side.
+* ttyACM0 - The argument of the Serial port. Change it to the name of the port on your side.
 
-**Note: Paths, directories and file names are Case SENSITIVE.**
+**Note: Paths, directories and file names are Case SENSITIVE. The serial port name too.**
 
